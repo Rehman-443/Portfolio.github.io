@@ -29,6 +29,7 @@ section{padding:95px 0;scroll-margin-top:80px}
 .heading h2 span{color:var(--cyan)}
 .heading p{color:var(--gray);line-height:1.8}
 
+
 /* NAVBAR */
 header{position:fixed;top:0;width:100%;z-index:100;background:#070c16ed;backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
 nav{height:75px;display:flex;align-items:center;justify-content:space-between}
@@ -38,6 +39,7 @@ nav{height:75px;display:flex;align-items:center;justify-content:space-between}
 .nav-links a{font-size:13px;color:var(--gray);transition:.3s}
 .nav-links a:hover{color:var(--cyan)}
 .menu-btn{display:none;background:none;border:0;color:white;font-size:24px}
+
 
 /* HOME */
 .hero{min-height:100vh;display:flex;align-items:center;padding-top:100px;background:radial-gradient(ellipse at 75% 40%,#10294355,transparent 55%)}
@@ -58,6 +60,7 @@ nav{height:75px;display:flex;align-items:center;justify-content:space-between}
 .profile-label strong{color:var(--cyan)}
 .profile-label p{color:var(--gray);margin-top:7px;font-size:13px}
 
+
 /* ABOUT */
 .about-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:65px;align-items:center}
 .about-text p{font-size:17px;line-height:2.1;color:var(--gray);margin-bottom:25px}
@@ -69,6 +72,7 @@ nav{height:75px;display:flex;align-items:center;justify-content:space-between}
 .about-photo img{width:100%;height:100%;object-fit:cover;object-position:center top}
 .interest-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .interest-tags span{font-size:12px;padding:9px 13px;border-radius:20px;background:#19d9f411;color:var(--cyan);border:1px solid #19d9f433}
+
 
 /* SKILLS */
 .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -88,6 +92,7 @@ nav{height:75px;display:flex;align-items:center;justify-content:space-between}
 .progress-bar{height:9px;background:#273448;border-radius:20px;overflow:hidden}
 .progress-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--cyan));border-radius:20px}
 
+
 /* PROJECTS */
 .projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
 .project-card{background:linear-gradient(145deg,#0e1929,#0a1220);border:1px solid var(--border);padding:30px;border-radius:16px;transition:.3s}
@@ -104,6 +109,7 @@ nav{height:75px;display:flex;align-items:center;justify-content:space-between}
 .icon-agent{background:#eab30820;color:#facc15}
 .icon-library{background:#ec489920;color:#f472b6}
 
+
 /* EDUCATION - OPEN TIMELINE */
 .education-section{background:linear-gradient(180deg,#0a1423,#070c16)}
 .timeline{max-width:850px;margin:auto;position:relative}
@@ -115,6 +121,11 @@ nav{height:75px;display:flex;align-items:center;justify-content:space-between}
 .education-card h3{font-size:23px;margin:13px 0}
 .education-card h4{color:#c1cde0;font-size:15px;margin-bottom:12px}
 .education-card p{color:var(--gray);font-size:13px;line-height:1.9}
+.certificate-image-link{display:block;max-width:650px;margin-top:20px;border:1px solid var(--border);border-radius:10px;overflow:hidden;transition:.3s}
+.certificate-image-link:hover{border-color:var(--cyan)}
+.certificate-image{display:block;width:100%;height:auto}
+.certificate-download{display:inline-flex;align-items:center;gap:8px;margin-top:15px;color:var(--cyan);font-size:13px}
+
 
 /* CONTACT */
 .contact-section{border-top:1px solid var(--border)}
@@ -141,6 +152,7 @@ nav{height:75px;display:flex;align-items:center;justify-content:space-between}
 .send-btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px #20d9f433}
 .send-btn:disabled{opacity:.7;cursor:not-allowed;transform:none;box-shadow:none}
 
+
 /* Form status message (success / error) */
 .form-status{display:none;margin-top:22px;padding:15px 18px;border-radius:12px;font-size:14px;line-height:1.7;text-align:center}
 .form-status.show{display:block}
@@ -148,6 +160,7 @@ nav{height:75px;display:flex;align-items:center;justify-content:space-between}
 .form-status.error{background:#ef444418;border:1px solid #ef444466;color:#f87171}
 .form-status a{color:var(--cyan);text-decoration:underline}
 .hp-field{position:absolute;left:-9999px;opacity:0;height:0;width:0;pointer-events:none}
+
 
 /* FOOTER */
 footer{text-align:center;background:#060b14;padding:40px 15px 25px;border-top:1px solid var(--border)}
@@ -157,6 +170,7 @@ footer{text-align:center;background:#060b14;padding:40px 15px 25px;border-top:1p
 .footer-socials a:hover{color:var(--cyan);border-color:var(--cyan);transform:translateY(-5px)}
 .footer-copy{font-size:13px;color:#8191a8;letter-spacing:1px}
 .footer-copy span{color:var(--cyan)}
+
 
 /* RESPONSIVE */
 @media(max-width:850px){
@@ -204,6 +218,7 @@ section{padding:75px 0}
 <li><a href="#about">About</a></li>
 <li><a href="#skills">Skills</a></li>
 <li><a href="#projects">Projects</a></li>
+<li><a href="#experience">Experience</a></li>
 <li><a href="#education">Education</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
@@ -218,15 +233,15 @@ section{padding:75px 0}
 <div>
 <h1>Hi, I'm<br><span>Mutee Ur Rehman.</span></h1>
 <p class="hero-intro">
+Data Analyst <span>·</span>
 BS Data Science Student <span>·</span>
-Full Stack Developer <span>·</span>
-AI & Machine Learning Enthusiast
+Python & Data Visualization
 </p>
 <div class="role-tags">
-<span><i class="fas fa-brain"></i> AI & ML Enthusiast</span>
-<span><i class="fas fa-code"></i> Full Stack Developer</span>
-<span><i class="fas fa-laptop-code"></i> Aspiring Software Developer</span>
-<span><i class="fas fa-database"></i> Data Science Student</span>
+<span><i class="fas fa-chart-line"></i> Data Analysis</span>
+<span><i class="fas fa-chart-pie"></i> Power BI</span>
+<span><i class="fas fa-table"></i> Excel</span>
+<span><i class="fas fa-database"></i> SQL (Basic)</span>
 </div>
 <div class="resume-cta">
 <a class="resume-link" href="resume.pdf" download>
@@ -264,14 +279,14 @@ I am <strong>Mutee Ur Rehman</strong>, a BS Data Science student at
 full-stack development, and building intelligent software solutions.
 </p>
 <p>
-I am passionate about <strong>Artificial Intelligence, Machine Learning,
-Data Science, and Web Development</strong>. I enjoy learning new
-technologies, solving practical problems, and developing projects
-that turn ideas into useful solutions.
+I recently completed a <strong>Data Analyst Internship at NexLevr</strong>
+(November 15–December 15, 2026). I am building my skills in
+<strong>Excel, Power BI, data visualization, Python, and basic SQL</strong>.
 </p>
 <p>
-My goal is to strengthen my technical skills, gain practical industry
-experience, and grow as a developer in the technology field.
+I enjoy learning new technologies, solving practical problems, and turning
+data into useful insights. I am looking to grow in data analytics and
+data science.
 </p>
 
 <div class="about-details">
@@ -279,8 +294,8 @@ experience, and grow as a developer in the technology field.
 <div class="detail"><small>DEGREE</small><strong>BS Data Science</strong></div>
 <div class="detail"><small>UNIVERSITY</small><strong>Air University</strong></div>
 <div class="detail"><small>BASED IN</small><strong>Pakistan</strong></div>
-<div class="detail"><small>FIELD</small><strong>AI & Machine Learning</strong></div>
-<div class="detail"><small>AGE</small><strong>19</strong></div>
+<div class="detail"><small>FIELD</small><strong>Data Analytics</strong></div>
+
 </div>
 </div>
 
@@ -314,6 +329,26 @@ experience, and grow as a developer in the technology field.
 <i class="fas fa-brain ai-icon"></i>
 <h3>AI Fundamentals</h3>
 <p>Search algorithms, intelligent agents and machine learning fundamentals.</p>
+</div>
+<div class="skill-card">
+<i class="fas fa-chart-pie" style="color:#f2c811"></i>
+<h3>Power BI</h3>
+<p>Business intelligence and data visualization.</p>
+</div>
+<div class="skill-card">
+<i class="fas fa-table" style="color:#34a853"></i>
+<h3>Excel</h3>
+<p>Spreadsheet-based data organization and analysis.</p>
+</div>
+<div class="skill-card">
+<i class="fas fa-database" style="color:#60a5fa"></i>
+<h3>SQL (Basic)</h3>
+<p>Foundational SQL knowledge for working with data.</p>
+</div>
+<div class="skill-card">
+<i class="fas fa-chart-line" style="color:#34d399"></i>
+<h3>Data Visualization</h3>
+<p>Presenting data clearly through visual summaries.</p>
 </div>
 </div>
 
@@ -396,11 +431,48 @@ experience, and grow as a developer in the technology field.
 </div>
 </section>
 
+<!-- EXPERIENCE & CERTIFICATE -->
+<section class="education-section" id="experience">
+<div class="container">
+<div class="heading">
+<small>// 04. PROFESSIONAL EXPERIENCE</small>
+<h2>Experience &amp; <span>Certificate</span></h2>
+<p>My industry experience and professional credential.</p>
+</div>
+
+<div class="timeline">
+<div class="education-item">
+<div class="education-dot"></div>
+<div class="education-card">
+<small>NOVEMBER 15–DECEMBER 15, 2026</small>
+<h3>Data Analyst Intern</h3>
+<h4><i class="fas fa-building"></i> NexLevr</h4>
+</div>
+</div>
+
+<div class="education-item">
+<div class="education-dot"></div>
+<div class="education-card">
+<small>INTERNSHIP CERTIFICATE</small>
+<h3>NexLevr Internship — Data Analyst Intern</h3>
+<p>Certificate ID: <strong>NEX2601378</strong></p>
+<a class="certificate-image-link" href="nexlevr-internship-certificate.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open NexLevr internship certificate in a new tab">
+<img class="certificate-image" src="nexlevr-internship-certificate.jpg" alt="NexLevr certificate of completion for Mutee Ur Rehman as a Data Analyst Intern, November 15 to December 15, 2026. Certificate ID NEX2601378.">
+</a>
+<a class="certificate-download" href="nexlevr-internship-certificate.jpg" download>
+<i class="fas fa-download"></i> Download Certificate
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
 <!-- EDUCATION -->
 <section class="education-section" id="education">
 <div class="container">
 <div class="heading">
-<small>// 04. ACADEMIC BACKGROUND</small>
+<small>// 05. ACADEMIC BACKGROUND</small>
 <h2>My <span>Education</span></h2>
 <p>My academic journey and qualifications.</p>
 </div>
@@ -436,9 +508,9 @@ experience, and grow as a developer in the technology field.
 <div class="container">
 
 <div class="contact-heading">
-<small style="color:var(--cyan);letter-spacing:3px">// 05. CONTACT</small>
+<small style="color:var(--cyan);letter-spacing:3px">// 06. CONTACT</small>
 <h2>Let's build something <span>together</span></h2>
-<p>Open to internships, collaborations, and entry-level opportunities in web development, data science, and AI/ML.</p>
+<p>Open to entry-level opportunities and collaborations in data analytics and data science.</p>
 </div>
 
 <div class="contact-layout">
@@ -495,8 +567,8 @@ experience, and grow as a developer in the technology field.
 <!-- FOOTER -->
 <footer>
 <p class="footer-role">
-BS Data Science Student · Full Stack Developer ·
-AI & Machine Learning Enthusiast · Aspiring Developer
+Data Analyst · BS Data Science Student ·
+Power BI · Excel · Data Visualization
 </p>
 
 <div class="footer-socials">
